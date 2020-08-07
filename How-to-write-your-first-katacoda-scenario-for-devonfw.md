@@ -1,4 +1,4 @@
-* Fork repository that contains the existing tutorials https://github.com/devonfw/katacoda-scenarios
+* Fork the repository that contains the existing tutorials https://github.com/devonfw/katacoda-scenarios
 * Register at https://katacoda.com. In the registration process you are asked to configure a repository. Choose the manual configuration and follow the steps for the forked repository.
 * Execute npm install katacoda-cli –global to install die katacoda-cli
 * Clone the forked repository
